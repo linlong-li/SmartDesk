@@ -1,0 +1,8 @@
+/board/SmartDesk_backup/
+/board/*.eprj2-wal
+/board/*.eprj2-shm
+/board/*.eprj2-journal
+/SmartDesk/desk
+/SmartDesk/desk.exe
+*.o
+*.obj

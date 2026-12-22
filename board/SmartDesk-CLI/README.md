@@ -51,3 +51,4 @@
 3. 增加电源输入与保护、USB、屏幕、STM32 和仪表接口。修改后重新同步、审查封装、检查网表和 DRC，重点核对同步后是否有器件被移到板外。
 
 参考 [全志 T113-S3 数据手册](https://datasheet.lcsc.com/datasheet/pdf/a431990106c90c1e37535402cd34f7c4.pdf) 和 [TI TPS62A02 数据手册](https://www.ti.com/lit/ds/symlink/tps62a02.pdf)。
+最新调整后为447段，DRC及飞线均为零，间距不足剩C13，报告已更新，待重开验收。

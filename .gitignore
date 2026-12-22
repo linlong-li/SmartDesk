@@ -1,4 +1,8 @@
 /board/SmartDesk_backup/
+/board/SmartDesk-CLI/*_backup/
+/board/SmartDesk-CLI/*.eprj2-wal
+/board/SmartDesk-CLI/*.eprj2-shm
+/board/SmartDesk-CLI/*.eprj2-journal
 /board/*.eprj2-wal
 /board/*.eprj2-shm
 /board/*.eprj2-journal

@@ -1,0 +1,5 @@
+﻿pair,net,source,load,inferred,xy_mm,z_mm,layer_sequence,gap_p50_mm,gap_p90_mm,nominal_mm,edge_bands_mm,signed_peak_xy_mm,peak_x,peak_y,low_mm,high_mm,lost_xy_mm,window_count,outside_mm,longest_mm,review
+A,USB0_P,U2.115,CN3.A6,False,30.238461,0,1,0.178073,1.74752,0.178073,L1=0.138073..0.218073,0.303119,24.95835,40.48729,0.138073,0.218073,0,2,12.830691,11.663253,inspect-windows | relative-band-only
+A,USB0_N,U2.114,CN3.A7,False,27.3606,0,1,0.178073,1.74752,0.178073,L1=0.138073..0.218073,-0.303119,22.762032,43.150968,0.138073,0.218073,0,2,9.85625,8.81485,branch-or-unused | inspect-windows | relative-band-only | tap
+B,USB0_P,U2.115,CN3.B6,False,27.069663,0,1,0.178073,1.74752,0.178073,L1=0.138073..0.218073,0.303119,24.95835,40.48729,0.138073,0.218073,0,2,9.661892,8.494454,branch-or-unused | inspect-windows | relative-band-only
+B,USB0_N,U2.114,CN3.B7,False,26.873972,0,1,0.178073,1.74752,0.178073,L1=0.138073..0.218073,-0.303119,22.762032,43.150968,0.138073,0.218073,0,2,9.369622,8.328222,branch-or-unused | inspect-windows | relative-band-only | tap

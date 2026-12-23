@@ -11,11 +11,11 @@
 
 ## 当前进度
 
-**原型设计中，暂勿投板。** 四层 PCB 现有 130 个器件。已手工布线的模块包括主时钟、RTC 域供电、上电复位、[microSD 启动接口](board/SmartDesk-CLI/Storage.png)、[USB0 下载口](board/SmartDesk-CLI/USB.png)和[主电源保护](board/SmartDesk-CLI/Power_Input.png)。保存重开后 PCB 原生 DRC 为 0，现有网表飞线为 0。原理图仍有 97 个悬空引脚，悬空线已清零。[逐孔复核](board/SmartDesk-CLI/via-review.csv)无阻断或待复核项。屏幕选型见 [模组核对记录](board/SmartDesk-CLI/LCD.md)。
+**原型设计中，暂勿投板。** 四层 PCB 现有 147 个器件。已手工布线的模块包括主时钟、RTC 域供电、上电复位、[microSD 启动接口](board/SmartDesk-CLI/Storage.png)、[USB0 下载口](board/SmartDesk-CLI/USB.png)和[主电源保护](board/SmartDesk-CLI/Power_Input.png)。LCD 已同步，尚余 46 条飞线，71 项 DRC 均为未连接。[逐孔复核](board/SmartDesk-CLI/via-review.csv)无阻断或待复核项。屏幕选型见 [模组核对记录](board/SmartDesk-CLI/LCD.md)。
 
 - Linux 主控选用全志 T113-S3。已画 5 V 转 3.3 V、0.95 V、1.5 V 的 TPS62A02PDDCR 降压电路初稿，1.8 V 计划使用内部 LDOA。需复核上电时序、使能、复位及各电源域。
 - 音频初稿采用 PAM8302AADCR 单声道功放和驻极体麦克风。麦克风供电网络已统一为 `+3V3`，功放使能接 PG12，上电默认关闭。需实测模拟电源、静音和开关机爆音。
-- UART0 已引出到 TP11～TP13。RTC 域随主电源断电，独立走时方案尚未实现。启动存储暂选 3.3 V、4 位 microSD，未实测启动。CN4 为 5 V 主电源口，CN3 为 USB 下载口，两个接口的 VBUS 分开。显示接口待定。
+- UART0 已引出到 TP11～TP13。RTC 域随主电源断电，独立走时方案尚未实现。启动存储暂选 3.3 V、4 位 microSD，未实测启动。CN4 为 5 V 主电源口，CN3 为 USB 下载口，两个接口的 VBUS 分开。显示接口采用四通道 MIPI DSI。
 - 软件已有温湿度串口练习，可先在现有 i.MX6ULL 开发板上练习。仪表功能尚未实现。
 
 ## 仪表功能规划
@@ -32,6 +32,6 @@
 
 ## 下次继续
 
-1. 优先核对 USB0 下载与供电保护，避免外部电源和电脑 USB 反灌。显示模组候选为 HL040BHD8904ACT，等供方确认排线、接口电压、背光及初始化资料后再定屏座和板框。
+1. 优先核对 USB0 下载与供电保护，避免外部电源和电脑 USB 反灌。显示模组候选为 HL040BHD8904ACT，已按资料画图，需复核排线折向及屏座位置。
 2. 根据采样需求选择 STM32，列出引脚、定时器、DMA、RAM 和供电预算。协调屏幕排线、探头接口、旋钮和外壳位置，评估主板与仪器板堆叠方案。
 3. 补齐最小系统原理图，复核供电和引脚复用，完成预布局及电气规则检查。软件先从串口助手的收发和日志功能开始。

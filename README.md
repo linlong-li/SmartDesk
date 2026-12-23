@@ -11,7 +11,7 @@
 
 ## 当前进度
 
-**原型设计中，暂勿投板。** 四层 PCB 现有 129 个器件。已手工布线的模块包括主时钟、RTC 域供电、上电复位、[microSD 启动接口](board/SmartDesk-CLI/Storage.png)、[USB0 下载口](board/SmartDesk-CLI/USB.png)和[主电源保护](board/SmartDesk-CLI/Power_Input.png)。保存重开后 PCB 原生 DRC 为 0，现有网表飞线为 0。原理图仍有 97 个悬空引脚和 2 条悬空线。另有两处下载口过孔标记，详见[逐孔复核](board/SmartDesk-CLI/README.md)。屏幕选型见 [模组核对记录](board/SmartDesk-CLI/LCD.md)。
+**原型设计中，暂勿投板。** 四层 PCB 现有 129 个器件。已手工布线的模块包括主时钟、RTC 域供电、上电复位、[microSD 启动接口](board/SmartDesk-CLI/Storage.png)、[USB0 下载口](board/SmartDesk-CLI/USB.png)和[主电源保护](board/SmartDesk-CLI/Power_Input.png)。保存重开后 PCB 原生 DRC 为 0，现有网表飞线为 0。原理图仍有 97 个悬空引脚和 2 条悬空线。[逐孔复核](board/SmartDesk-CLI/via-review.csv)无阻断或待复核项。屏幕选型见 [模组核对记录](board/SmartDesk-CLI/LCD.md)。
 
 - Linux 主控选用全志 T113-S3。已画 5 V 转 3.3 V、0.95 V、1.5 V 的 TPS62A02PDDCR 降压电路初稿，1.8 V 计划使用内部 LDOA。需复核上电时序、使能、复位及各电源域。
 - 音频初稿采用 PAM8302AADCR 单声道功放和驻极体麦克风。麦克风供电网络已统一为 `+3V3`，功放使能接 PG12，上电默认关闭。需实测模拟电源、静音和开关机爆音。
